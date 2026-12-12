@@ -1,10 +1,10 @@
-# 🚚 VeloCargo — Logística & Distribuição
+# VeloCargo — Logística & Distribuição
 
-Sistema de console em **PHP** para gerenciar a operação de uma transportadora: clientes, frota de veículos, pedidos de frete, precificação, seguro e relatórios.
+Sistema de console em **PHP** para gerenciar a operação de uma transportadora, clientes, frota de veículos, pedidos de frete, precificação, seguro e relatórios.
 
 Projeto desenvolvido como **atividade final do 2º semestre** de Análise e Desenvolvimento de Sistemas, na disciplina de Análise e Projeto de Sistemas Orientados a Objetos.
 
-## Sobre o projeto
+## Sobre
 
 A VeloCargo é uma transportadora regional que controlava despacho, frota e faturamento em planilhas e mensagens, o que gerava veículos incompatíveis com a carga, falta de rastreabilidade e demora no cálculo dos fretes.
 
@@ -29,67 +29,22 @@ Este sistema resolve isso com um menu interativo no terminal, validações nas e
 - **Composição** — um pedido é composto por cliente, volumes, veículo e histórico de eventos
 - **Organização em camadas** — modelos, contrato, serviços, menus, console e dados iniciais separados em pastas
 
-## Estrutura do projeto
-
-```
-velocargo/
-├── HelloWorld.php            # ponto de entrada do sistema
-├── console/
-│   └── Console.php           # leitura e escrita no terminal
-├── contrato/
-│   └── Seguravel.php         # interface de seguro
-├── dadosIniciais/
-│   └── CargaInicial.php      # clientes, veículos e pedidos de exemplo
-├── frota/
-│   ├── Veiculo.php
-│   ├── MotocicletaEntregaRapida.php
-│   ├── UtilitarioUrbano.php
-│   └── CaminhaoRefrigerado.php
-├── menus/
-│   ├── MenuPrincipal.php
-│   ├── MenuClientes.php
-│   ├── MenuFrota.php
-│   ├── MenuPedidos.php
-│   └── MenuRelatorios.php
-├── modelos/
-│   └── Auxiliar.php          # formatação de moeda, peso e arredondamento
-├── pedidos/
-│   ├── Cliente.php
-│   ├── ClienteCorporativo.php
-│   ├── PedidoFrete.php
-│   ├── Volume.php
-│   └── EventoHistorico.php
-└── servicos/
-    ├── BaseEmMemoria.php     # armazenamento em memória
-    ├── MotorPrecificacao.php # cálculo do frete e do seguro
-    ├── ServicoDespacho.php   # avaliação e alocação da frota
-    └── ServicoRelatorios.php # consolidação do dia
-```
 
 ## Como executar
 
-Pré-requisito: **PHP 8** instalado.
+Com **PHP 8** instalado.
 
-Clone o repositório e rode o arquivo principal a partir da raiz do projeto:
+Clone o repositório e rode o arquivo principal a partir da raiz do projeto
 
 ```bash
-git clone <url-do-repositorio>
+git clone <url>
 cd velocargo
 php HelloWorld.php
 ```
 
-O menu principal abre no terminal. É só escolher uma opção digitando o número correspondente:
+O menu principal abre no terminal. É só escolher uma opção digitando o número correspondente
 
-```
-VELOCARGO LOGÍSTICA & DISTRIBUIÇÃO
-1 - Clientes
-2 - Frota de veiculos
-3 - Pedidos de frete
-4 - Relatórios
-0 - Encerrar expediente
-```
-
-> Os dados ficam apenas em memória: ao encerrar o programa, os cadastros feitos durante a execução são perdidos e a carga inicial é restaurada na próxima execução.
+> Os dados ficam apenas em memória, ao encerrar o programa, os cadastros feitos durante a execução são perdidos e a carga inicial é restaurada na próxima execução.
 
 ## Autores
 
